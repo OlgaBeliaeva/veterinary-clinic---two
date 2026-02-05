@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" /> <!-- Указываем кодировку страницы -->
+  <meta name="viewport" content="width=device-width, initial-scale=1" /> <!-- Масштабирование для мобильных -->
+  <title>Ветеринарная клиника</title> <!-- Заголовок вкладки браузера -->
+
+  <!-- Подключение внешнего CSS -->
+  <link rel="stylesheet" href="styles.css" />
+  
+</head>
+<body>
+  <!-- Шапка сайта -->
+  <header class="header">
+    <h1>Ветеринарная клиника</h1>
+    <!-- Навигационное меню -->
+<ul class="nav">
+  <li><a href="#o-klinike">О клинике</a></li>
+  <li><a href="#uslugi">Услуги</a></li>
+  <li><a href="#vrachi">Наши врачи</a></li>
+  <li><a href="#zapis">Запись</a></li>
+  <li><a href="kontakty.html">Контакты</a></li>
+</ul>
+  </header>
+
+  <!-- Основной контент в виде сетки карточек -->
+  <main class="grid">
+
+    <!-- Блок "О клинике" -->
+   <section id="o-klinike" class="card">
+      <h2>О клинике</h2>
+      <img src="assets/clinic-care.jpg" alt="Уход за питомцем" class="tile-img" />
+      <p>
+         Наша клиника впервые открыла свои двери для питомцев в 2003 году.<br>
+        </p>
+<p class="more-text hidden">
+    Мы заботимся о здоровье ваших питомцев и предлагаем широкий спектр ветеринарных услуг.
+    Мы работаем по международным стандартам «Pet friendly» и «Fear Free veterinary clinic».
+    Специалисты нашей клиники – не только первоклассные врачи, но и зоопсихологи –
+    они не только проведут точную диагностику и назначат эффективное лечение,
+    но и найдут подход к любому домашнему животному.
+    Полный спектр ветеринарной помощи 24/7.
+  </p>
+ <a href="#" class="more-button toggle-btn">Подробнее</a>
+    </section>
+
+    <!-- Блок "Услуги" -->
+   <section id="uslugi" class="card">
+      <h2>Услуги</h2>
+
+      <!-- Триггер-карточка для раскрытия списка услуг -->
+      <div id="service-trigger" class="service-card">
+        <img src="assets/uslugi.png" alt="Услуги клиники" class="tile-img" />
+        <h3>Посмотреть услуги</h3>
+      </div>
+
+      <!-- Скрытая сетка с остальными услугами -->
+      <div id="services-grid" class="services-grid hidden">
+        <div class="service-card">
+          <img src="assets/doctor-cat.jpg" alt="Вакцинация питомцев" class="tile-img" />
+          <h3>Вакцинация</h3>
+        </div>
+        <div class="service-card">
+          <img src="assets/analiz.png" alt="Анализы" class="tile-img" />
+          <h3>Анализы</h3>
+        </div>
+        <div class="service-card">
+          <img src="assets/steril.png" alt="Стерилизация" class="tile-img" />
+          <h3>Стерилизация</h3>
+        </div>
+        <div class="service-card">
+          <img src="assets/rentgen.png" alt="Рентген" class="tile-img" />
+          <h3>Рентген</h3>
+        </div>
+        <div class="service-card">
+          <img src="assets/chip.png" alt="Чипирование" class="tile-img" />
+          <h3>Чипирование</h3>
+        </div>
+        <div class="service-card">
+          <img src="assets/osmotr.png" alt="Вакцинация питомцев" class="tile-img" />
+          <h3>Осмотр и лечение</h3>
+        </div>
+          <!-- Кнопка "Назад" -->
+    <div id="service-back" class="back-button">
+      <h3>← Назад</h3>
+    </div>
+      </div>
+    </section>
+
+    <!-- Блок "Наши врачи" -->
+<section id="vrachi" class="card">
+  <h2>Наши врачи</h2>
+  <img src="assets/doctor-smile.jpg" alt="Наши ветеринары" class="tile-img" />
+  <p>
+    Наши врачи обладают высокой квалификацией и многолетним опытом в области ветеринарной медицины.
+  </p>
+
+  <p class="more-text hidden">
+    1. <strong>Иванова Елена Сергеевна</strong>, ветеринарный терапевт и хирург — осуществляет диагностику и лечение внутренних заболеваний, проводит хирургические вмешательства с применением современных анестезиологических протоколов.<br><br>
+
+    2. <strong>Орлов Дмитрий Викторович</strong>, ветеринарный кардиолог — специализируется на профилактике, диагностике и лечении заболеваний сердечно-сосудистой системы у мелких и крупных животных, применяет эхокардиографию и лабораторные методы исследования.<br><br>
+
+    3. <strong>Морозова Анна Владимировна</strong>, ветеринарный стоматолог — проводит комплексное обследование и лечение стоматологических патологий, включая профессиональную гигиену полости рта, терапевтическое и хирургическое вмешательство.<br><br>
+
+    4. <strong>Коваленко Андрей Петрович</strong>, специалист по инфекционным заболеваниям и вакцинации — осуществляет иммунизацию, профилактику и лечение инфекционных заболеваний с использованием современных вакцин и протоколов биологической безопасности.<br><br>
+
+    5. <strong>Соколова Мария Алексеевна</strong>, ветеринарный зоопсихолог и терапевт — применяет поведенческие и когнитивные методы для адаптации животных к стрессовым ситуациям, улучшения их эмоционального состояния и профилактики поведенческих нарушений.
+  </p>
+
+  <a href="#" class="more-button toggle-btn">Подробнее</a>
+</section>
+
+    <!-- Блок "Запись на приём" -->
+    <section id="zapis" class="card">
+      <h2>Запись на приём</h2>
+      <img src="assets/doctor-dog.png" alt="Врач записывает приём" class="tile-img" />
+      <!-- Форма записи -->
+      <form id="appointmentForm">
+        <input type="text" name="name" placeholder="Ваше имя" required />
+        <input type="tel" name="phone" placeholder="Телефон" required />
+       <input type="date" name="date" id="dateInput" required />
+        <button type="submit">Записаться</button>
+      </form>
+      <!-- Сообщение об ошибках -->
+  <div id="formMessage" class="form-message"></div>
+    </section>
+
+    <!-- Блок "Контакты" -->
+   <section class="card tile" id="contacts">
+      <h2>Контакты</h2>
+      <img src="assets/doctor-welpe.jpg" alt="Ветеринар с котёнком" class="tile-img" />
+      <p>Телефоны:<br>+380 (57) 123-45-67<br> +38 (093) 043-10-17<br>
+
++38 (067) 648-93-57</p>
+      <p>Email: info@vetclinic.kh.ua</p>
+      <p>Адрес: улица 23-го Августа, 59, Харьков, Украина</p>
+      <!-- Карта Google: ул. 23-го Августа, 59, Харьков -->
+  <!-- Кнопка -->
+ <p>
+    <a href="kontakty-map.html" class="map-link">Посмотреть на карте</a>
+  </p>
+    </section>
+  </main>
+
+  <!-- Подключение JS -->
+<script src="script.js"></script>
+
+  <!-- Футер -->
+  <footer class="footer">
+    <!-- Соцсети -->
+    <div class="footer-social">
+      <a href="https://www.instagram.com" target="_blank" aria-label="Instagram">
+        <img src="assets/icon-instagram.svg" alt="Instagram" />
+      </a>
+      <a href="https://telegram.org" target="_blank" aria-label="Telegram">
+        <img src="assets/icon-telegram.svg" alt="Telegram" />
+      </a>
+      <a href="https://www.facebook.com" target="_blank" aria-label="Facebook">
+        <img src="assets/icon-facebook.svg" alt="Facebook" />
+      </a>
+    </div>
+
+    <!-- Копирайт -->
+    <p class="footer-copy">© 2025 Ветеринарная клиника. Все права защищены.</p>
+  </footer>
+</body>
+</html>
